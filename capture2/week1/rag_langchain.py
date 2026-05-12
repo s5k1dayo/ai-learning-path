@@ -1,4 +1,4 @@
-#此版本为导入专业rag操作库的原理探索版
+#此版本为导入专业rag操作库的高级版
 from dotenv import load_dotenv
 import os
 
